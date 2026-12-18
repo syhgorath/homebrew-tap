@@ -1,8 +1,8 @@
 cask "gitarc" do
   arch arm: "aarch64"
 
-  version "0.10.7"
-  sha256 "e19f9a78bdefcbe490079dc2220319729847af824d88e1776203f2917aad1a9b"
+  version "0.10.8"
+  sha256 "a1efd7c8c19b43eb5b85e166b7cbe335c40df8b6e368e24056606e81c8a98256"
 
   url "https://github.com/syhgorath/gitarc/releases/download/v#{version}/GitArc_#{version}_#{arch}.dmg"
   name "GitArc"
